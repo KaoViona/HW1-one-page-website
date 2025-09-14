@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>蛋糕工坊</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body class="max-w-full mx-auto font-sans bg-white">
+
+  <!-- 標題 + Logo -->
+  <div class="flex flex-col sm:flex-row items-center justify-center sm:justify-start p-4">
+    <a href="#">
+      <img src="https://i4.momoshop.com.tw/1658333242/goodsimg/0004/963/952/4963952_R.webp" class="w-48">
+    </a>
+    <h1 class="text-4xl sm:text-5xl font-bold text-[#d1ab79] font-serif mt-2 sm:mt-0 sm:ml-4">蛋糕工坊 make a cake</h1>
+  </div>
+
+  <!-- 導覽列 -->
+  <ul class="flex justify-center bg-[#d9b898]">
+    <li class="px-6 py-2 font-bold tracking-wide text-white hover:bg-[#77a68a] hover:text-[#94d7e0] transition">
+      <a href="#s1">檔期優惠</a>
+    </li>
+    <li class="px-6 py-2 font-bold tracking-wide text-white hover:bg-[#77a68a] hover:text-[#94d7e0] transition">
+      <a href="#s2">看菜單</a>
+    </li>
+    <li class="px-6 py-2 font-bold tracking-wide text-white hover:bg-[#77a68a] hover:text-[#94d7e0] transition">
+      <a href="#s3">我要訂位</a>
+    </li>
+    <li class="px-6 py-2 font-bold tracking-wide text-white hover:bg-[#77a68a] hover:text-[#94d7e0] transition">
+      <a href="#s4">聯絡我們</a>
+    </li>
+  </ul>
+
+  <!-- Carousel 區塊 -->
+  <section id="s1" class="w-full">
+    <h1 class="text-3xl font-bold text-center my-6">夏季限定</h1>
+    <div class="relative w-full overflow-hidden">
+      <div class="carousel relative">
+        <div class="carousel-inner flex transition-transform duration-500 ease-in-out">
+          <img src="https://www.look-in.com.tw/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBN1dxQlE9PSIsImV4cCI6bnVsbCwicHVyIjoiYmxvYl9pZCJ9fQ==--29519377addeef6737042b9a5ae31ba08ba7a157/750003.jpg" class="w-full">
+          <img src="https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/2022/05/17/1/17017631.jpg&s=Y&x=0&y=0&sw=1280&sh=710&exp=3600" class="w-full">
+          <img src="https://media.zenfs.com/en/marieclaire.tw/478c42ed2da7801860195ca76e7cd4b3" class="w-full">
+          <img src="https://wowlavie-aws.hmgcdn.com/file/article_all/A1498790812.jpg" class="w-full">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 菜單 -->
+  <section id="s2" class="container mx-auto my-10">
+    <h1 class="text-3xl font-bold text-center">看菜單</h1>
+    <hr class="my-4">
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+      <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+        <img src="https://www.mydiybc.com/img/MenuCateGroups/5def35d4-0d5a-4b6e-9649-d5b9e3b13a14.jpg?v=220511092319" class="w-full">
+        <h4 class="text-center text-xl font-bold py-2">經典</h4>
+      </div>
+      <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+        <img src="https://diybcstorage.blob.core.windows.net/recipeimages/244a6cb4-2531-454e-b8ac-7ca816f44c70/wi/wi1-244a6cb4-2531-454e-b8ac-7ca816f44c70.jpg?v=221124042130" class="w-full">
+        <h4 class="text-center text-xl font-bold py-2">生日</h4>
+      </div>
+      <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+        <img src="https://diybcstorage.blob.core.windows.net/recipeimages/7a522b97-1e9c-474a-81e5-93c5d4396765/wi/wi1-7a522b97-1e9c-474a-81e5-93c5d4396765.jpg?v=221124105434" class="w-full">
+        <h4 class="text-center text-xl font-bold py-2">全素</h4>
+      </div>
+      <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+        <img src="https://diybcstorage.blob.core.windows.net/recipeimages/f274c337-f10d-4d37-b9a3-5c1e16f48a00/wi/wi1-f274c337-f10d-4d37-b9a3-5c1e16f48a00.jpg?v=221124035303" class="w-full">
+        <h4 class="text-center text-xl font-bold py-2">造型</h4>
+      </div>
+      <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+        <img src="https://diybcstorage.blob.core.windows.net/recipeimages/c2e0701b-a17e-43c9-8e4d-b6c92f2db8d1/wi/wi1-c2e0701b-a17e-43c9-8e4d-b6c92f2db8d1.jpg?v=230427035620" class="w-full">
+        <h4 class="text-center text-xl font-bold py-2">季節</h4>
+      </div>
+      <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+        <img src="https://diybcstorage.blob.core.windows.net/recipeimages/cf0f8fc4-8ef1-46ba-aeaa-b7aecd44cbdd/wi/wi1-cf0f8fc4-8ef1-46ba-aeaa-b7aecd44cbdd.jpg?v=221124045326" class="w-full">
+        <h4 class="text-center text-xl font-bold py-2">紀念</h4>
+      </div>
+      <div class="bg-white rounded-xl shadow-lg overflow-hidden flex flex-col items-center justify-center p-4">
+        <img src="https://cdn.discuss.com.hk/t/90d92b/f/800x0/http://pic.sc.chinaz.com/Files/pic/faces/2556/02.png" class="w-24">
+        <a href="https://store.line.me/stickershop/product/608/zh-Hant" target="_blank" class="mt-4 bg-blue-500 text-white px-4 py-2 rounded-lg hover:bg-blue-600">看更多</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 我要訂位 -->
+  <section id="s3" class="container mx-auto my-10">
+    <h1 class="text-3xl font-bold text-center">我要訂位</h1>
+    <hr class="my-4">
+    <div class="bg-gray-100 p-6 rounded-lg shadow-lg text-center">
+      <a href="https://accounts.google.com/InteractiveLogin/identifier" target="_blank" class="text-blue-600 underline">請使用 email 登入</a>
+    </div>
+  </section>
+
+  <!-- 聯絡資訊 -->
+  <section id="s4" class="container mx-auto my-10">
+    <h1 class="text-3xl font-bold text-center">聯絡資訊</h1>
+    <hr class="my-4">
+    <div class="text-center sm:text-left">
+      <h4 class="text-xl font-bold">蛋糕工坊 make a cake</h4>
+      <p>地址: 105台北市松山區南京東路四段195號</p>
+      <p>客服專線: 0965-485-731</p>
+      <p>客服時間: 週一 ~ 週五 9:30-12:00 / 13:00-18:00</p>
+      <p>週六、週日、國定假日(含連假)休息</p>
+    </div>
+  </section>
+
+  <!-- 回頂部按鈕 -->
+<button id="BackTop"
+  class="hidden fixed bottom-6 right-6 w-12 h-12 bg-gray-800 text-white rounded-full shadow-lg flex items-center justify-center p-2 transition-all duration-300 hover:bg-gray-700 hover:scale-110">
+  <svg xmlns="http://www.w3.org/2000/svg"
+       viewBox="0 0 24 24"
+       fill="none"
+       stroke="currentColor"
+       stroke-width="2.5"
+       stroke-linecap="round"
+       stroke-linejoin="round"
+       class="w-full h-full">
+    <path d="M5 15l7-7 7 7" />
+  </svg>
+</button>
+
+
+
+  <script>
+  $(function(){
+    $('#BackTop').click(function(){
+      $('html,body').animate({scrollTop:0}, 333);
+    });
+    $(window).scroll(function() {
+      if ( $(this).scrollTop() > 300 ){
+        $('#BackTop').fadeIn(222);
+      } else {
+        $('#BackTop').stop().fadeOut(222);
+      }
+    }).scroll();
+  });
+  </script>
+
+</body>
+</html>
